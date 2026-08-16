@@ -1,3 +1,26 @@
+# Hi there 👋, I'm KAMAL SINGH  
+
+## 🚀 About Me  
+I'm a passionate developer from India, exploring new technologies and building creative projects.  
+
+## 🛠 Skills  
+- Add your programming languages here (e.g., Python, JavaScript, C++)  
+- Add frameworks/tools (e.g., React, Node.js, Django, Git)  
+
+## 📂 Projects  
+- [Project 1](https://github.com/kamal0204/Project1) – Short description  
+- [Project 2](https://github.com/kamal0204/Project2) – Short description  
+
+## 🏆 Achievements  
+- Certifications, hackathons, or awards  
+
+## 📫 Contact  
+- Email: iu4517588@gmail.com  
+- LinkedIn: www.linkedin.com/in/
+kamal-singh-048567341 
+
+## ⚡ Fun fact  
+I enjoy coding challenges, open-source contributions, and anime!  
 ## Hi there 👋
 
 <!--
